@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/rahma-math-ai-studio/sw.js', { scope: '/rahma-math-ai-studio/' })})}
