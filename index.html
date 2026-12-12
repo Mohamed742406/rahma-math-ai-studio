@@ -30,7 +30,16 @@
     />
     <script type="module" crossorigin src="/rahma-math-ai-studio/assets/index-7e4cecd2.js"></script>
     <link rel="stylesheet" crossorigin href="/rahma-math-ai-studio/assets/index-DEEHNAVu.css">
-  <link rel="manifest" href="/rahma-math-ai-studio/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/rahma-math-ai-studio/registerSW.js"></script></head>
+  <link rel="manifest" href="/rahma-math-ai-studio/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/rahma-math-ai-studio/registerSW.js"></script>  <style>
+    /* keep anchored sections clear of the sticky header (65px desktop / 57px mobile) */
+    html { scroll-padding-top: 74px; }
+    section, [id] { scroll-margin-top: 74px; }
+    @media (max-width: 1023px) {
+      html { scroll-padding-top: 66px; }
+      section, [id] { scroll-margin-top: 66px; }
+    }
+  </style>
+</head>
   <body class="bg-[#F8FAFC] text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-900">
     <div id="root"></div>
   </body>
